@@ -1,4 +1,6 @@
-# Stets Home — Smart Home Management Application
+# Projects
+
+## Stets Home — Smart Home Management Application
 
 ## Project Overview
 
