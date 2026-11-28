@@ -66,9 +66,9 @@ Extended the Software Requirements Specification (SRS) for the second release of
 
 Project Scope:
 
-• Defined functional requirements for vocabulary flashcards and video viewing features.
-• Updated UML Use Case Diagram.
-• Documented use cases, quality attributes, business rules, and glossary.
+- Defined functional requirements for vocabulary flashcards and video viewing features.
+- Updated UML Use Case Diagram.
+- Documented use cases, quality attributes, business rules, and glossary.
 
 Tools:
 
