@@ -1,6 +1,6 @@
 # Projects
 
-Project Structure
+Projects Structure
 
 ```
 Practicum Projects/
@@ -17,15 +17,14 @@ Practicum Projects/
 │   └── Дипломный проект. Программа и методика испытаний (ПМИ).pdf
 │
 ├── Requirements Specification for Chatty – Release 2/
-│   └── Спецификация требований ко второму релизу Chatty.pdf
+│   └── Проект 1. Спецификация требований к ПО Chatty 2.0.docs
 │
 ├── Nakarabine Online Store — Data Modeling and Database Project/
-│   ├── Логическая модель данных.drawio
-│   └── Словарь данных.pdf
+│   ├── Проект 2. Спецификация требований к ПО Накарабине_ver 2.0.docs
 │
 └── Setting a task for a developer of the Otium streaming service/
-    ├── Диаграмма последовательности.drawio
-    └── Задача на разработку.pdf
+    ├── Проект 3. Диаграмма последовательности стримингового сервиса Otium.drawio
+    └── Проект 3. Задача на разработку (проект).docs
 ```
 
 ## Stets Home — Smart Home Management Application
