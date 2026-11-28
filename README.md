@@ -47,7 +47,7 @@ Tools & Technologies:
 - DFD
 - ERD
 
-Conclusions
+Conclusions:
 
 The Stets Home project provided an opportunity to apply system analysis approaches to the design of a smart home management application.
 
@@ -74,7 +74,7 @@ Tools:
 
 UML Use Case
 
-Outcome
+Outcome:
 
 Delivered an updated requirements specification providing a structured foundation for the development and testing of new application features.
 
@@ -96,6 +96,7 @@ Tools & Methods:
 - Crow’s Foot
 - Database Normalization (3NF)
 
-Outcome
+Outcome:
+
 Delivered a structured logical data model and data dictionary to support database design and further application development.
 
