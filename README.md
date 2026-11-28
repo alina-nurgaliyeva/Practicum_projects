@@ -56,3 +56,22 @@ The analysis helped establish the core functionality of the proposed system, def
 As a result, the project includes a documented system concept, data models, process diagrams, and a UI prototype that can serve as a foundation for future development.
 
 This project strengthened my understanding of how system analysis connects business needs, user expectations, and technical solutions.
+
+
+# Requirements Specification for Chatty – Release 2
+
+Project Overview
+Extended the Software Requirements Specification (SRS) for the second release of Chatty, a language-learning application.
+
+Project Scope:
+• Defined functional requirements for vocabulary flashcards and video viewing features.
+• Updated UML Use Case Diagram.
+• Documented use cases, quality attributes, business rules, and glossary.
+
+Tools:
+UML Use Case
+
+Outcome
+Delivered an updated requirements specification providing a structured foundation for the development and testing of new application features.
+
+
