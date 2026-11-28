@@ -100,3 +100,24 @@ Outcome:
 
 Delivered a structured logical data model and data dictionary to support database design and further application development.
 
+# Setting a task for a developer of the Otium streaming service.
+Project Overview
+
+Analyzed business requirements and existing REST API architecture of the Otium streaming service to define a new feature and prepare development tasks.
+
+Project Scope
+
+- Analyzed stakeholder interview and identified business requirements.
+- Created a UML Sequence Diagram to describe system interactions.
+- Explored and tested existing REST API using Swagger.
+- Prepared a developer task for a new API operation.
+
+Tools & Methods:
+- UML Sequence Diagrams
+- REST API
+- Swagger
+
+
+Outcome:
+
+Delivered technical documentation and a structured development task to support the implementation of a new streaming service feature.
