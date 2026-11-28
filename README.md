@@ -1,5 +1,33 @@
 # Projects
 
+Project Structure
+
+```
+Practicum Projects/
+│
+├── README.md
+│
+├── Stets Home — Smart Home Management Application/
+│   ├── Дипломный проект. Карта пользовательских историй Stets Home в Miro.docs
+│   ├── Дипломный проект. DFD контекстного и логического уровня Stets Home.drawio
+│   ├── Дипломный проект. ER модель Stets Home.drawio
+│   ├── Словарь_данных.docs
+│   ├── Дипломный проект. Диаграмма структуры интерфейса Stets Home.drawio
+│   ├── Дипломный проект. Прототип в Figma.pdf
+│   └── Дипломный проект. Программа и методика испытаний (ПМИ).pdf
+│
+├── Requirements Specification for Chatty – Release 2/
+│   └── Спецификация требований ко второму релизу Chatty.pdf
+│
+├── Nakarabine Online Store — Data Modeling and Database Project/
+│   ├── Логическая модель данных.drawio
+│   └── Словарь данных.pdf
+│
+└── Setting a task for a developer of the Otium streaming service/
+    ├── Диаграмма последовательности.drawio
+    └── Задача на разработку.pdf
+```
+
 ## Stets Home — Smart Home Management Application
 
 Project Overview:
@@ -7,21 +35,6 @@ Project Overview:
 Stets Home is a conceptual smart home management application designed to help users monitor and control connected home devices through a single interface.
 
 The goal of this project was to analyze the requirements and design the structure and functionality of the proposed application.
-
-Project Structure
-
-```
-Practicum Projects/
-│
-├── README.md
-├── Карта пользовательских историй Stets Home в Miro .docs
-├── DFD контекстного и логического уровня Stets Home.drawio
-├── ER модель Stets Home.drawio
-├── Словарь_данных.docs
-├── Диаграмма структуры интерфейса Stets Home.drawio
-├── Прототип в Figma.pdf
-└── Программа и методика испытаний (ПМИ).pdf
-```
 
 Project Objectives:
 - Identify the needs and expectations of potential users.
@@ -79,7 +92,7 @@ Outcome:
 Delivered an updated requirements specification providing a structured foundation for the development and testing of new application features.
 
 
-# Nakarabine Online Store — Data Modeling and Database Project
+## Nakarabine Online Store — Data Modeling and Database Project
 
 Project Overview:
 Developed a logical data model and data dictionary for the Nakarabine e-commerce web application based on its Software Requirements Specification (SRS).
@@ -100,7 +113,8 @@ Outcome:
 
 Delivered a structured logical data model and data dictionary to support database design and further application development.
 
-# Setting a task for a developer of the Otium streaming service.
+## Setting a task for a developer of the Otium streaming service
+
 Project Overview
 
 Analyzed business requirements and existing REST API architecture of the Otium streaming service to define a new feature and prepare development tasks.
