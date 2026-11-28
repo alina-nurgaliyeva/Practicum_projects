@@ -2,13 +2,13 @@
 
 ## Stets Home — Smart Home Management Application
 
-## Project Overview
+Project Overview
 
 Stets Home is a conceptual smart home management application designed to help users monitor and control connected home devices through a single interface.
 
 The goal of this project was to analyze the requirements and design the structure and functionality of the proposed application.
 
-## Project Structure
+Project Structure
 
 ```
 Practicum Projects/
@@ -23,7 +23,7 @@ Practicum Projects/
 └── Программа и методика испытаний (ПМИ).pdf
 ```
 
-## Project Objectives
+Project Objectives
 - Identify the needs and expectations of potential users.
 - Define functional and non-functional requirements.
 - Model business processes and system interactions.
@@ -31,7 +31,7 @@ Practicum Projects/
 - Develop a user interface prototype.
 - Prepare testing documentation.
 
-## Project Deliverables
+Project Deliverables
 - Requirements specification
 - User Stories and User Story Map
 - Context and Logical DFD diagrams
@@ -40,14 +40,14 @@ Practicum Projects/
 - Prototype in Figma
 - Test Plan and Test Cases
 
-## Tools & Technologies
+Tools & Technologies
 - Figma
 - UML
 - BPMN
 - DFD
 - ERD
 
-## Conclusions
+Conclusions
 
 The Stets Home project provided an opportunity to apply system analysis approaches to the design of a smart home management application.
 
